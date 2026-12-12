@@ -10,70 +10,71 @@
     "toggleMenu": "Toggle navigation menu",
     "switchLangAria": "Switch language to Italian",
     "switchToLightAria": "Switch to light mode",
-    "switchToDarkAria": "Switch to dark mode"
+    "switchToDarkAria": "Switch to dark mode",
+    "experience": "Journey"
   },
   "hero": {
-    "badge": "Available for new opportunities · Italy & Remote",
+    "badge": "Available immediately · Italy & Remote",
     "firstName": "Mohamed",
     "lastName": "Mousa",
-    "subtitle": "Senior Full-\u2060Stack .NET Developer",
-    "descStart": "I design and build scalable enterprise software with ",
+    "subtitle": "Full-\u2060Stack .NET Developer",
+    "descStart": "I build web applications with ",
     "descAnd": " and ",
-    "descEnd": ", from database to deployment, for web and mobile.",
+    "descEnd": ", from the API and database to deployment.",
     "exploreProjects": "Explore Projects",
     "getInTouch": "Get in Touch",
     "downloadCv": "Download CV",
     "meta": "Puglia, Italy · Italian · English · Arabic",
-    "portraitAlt": "Portrait of Mohamed Mousa, Senior Full-\u2060Stack .NET Developer",
+    "portraitAlt": "Portrait of Mohamed Mousa, Full-\u2060Stack .NET Developer",
     "scrollAria": "Scroll down to About section",
     "scroll": "Scroll"
   },
   "about": {
     "eyebrow": "01 — About",
     "title": "Engineering software that lasts",
-    "intro1": "I'm a Senior Full-\u2060Stack .NET developer who builds enterprise applications meant to survive growth, not just launch.",
-    "intro2": "I own the whole path, from SQL Server schema to Angular UI to Azure deployment, using Clean Architecture, DDD and CQRS so codebases stay readable and testable as teams and requirements change. I work in Italian, English and Arabic, and I've delivered for clients in Italy, the UAE and the USA.",
+    "intro1": "I'm a Full-\u2060Stack .NET developer: C#, ASP.NET Core, Angular and SQL Server. I build applications meant to survive growth, not just launch.",
+    "intro2": "Since 2021 I've worked as a freelancer on backend components in microservice architectures. During my internship at Exprivia I built the Audio Store e-\u2060commerce platform from scratch with Clean Architecture. I hold a Higher Technical Diploma in Software Development (110/110) and work in Italian, English and Arabic.",
     "stats": {
-      "yearsValue": "5+",
-      "yearsLabel": "Years Building",
-      "projectsValue": "13+",
-      "projectsLabel": "Projects Shipped",
+      "yearsValue": "Since 2021",
+      "yearsLabel": "Backend .NET development",
+      "projectsValue": "110/110",
+      "projectsLabel": "Software Development diploma",
       "mobileValue": "10+",
-      "mobileLabel": "Mobile Apps",
+      "mobileLabel": "Mobile apps published",
       "cleanValue": "Clean",
-      "cleanLabel": "Architecture First"
+      "cleanLabel": "Architecture first"
     },
     "pillars": {
-      "p1Title": "Enterprise-\u2060Grade Architecture",
+      "p1Title": "Clean Architecture",
       "p1Desc": "Clean Architecture, DDD and CQRS give every system clear boundaries and testable layers, so it stays maintainable as it grows.",
       "p2Title": "Full-\u2060Stack Ownership",
       "p2Desc": "From SQL Server schemas and .NET APIs to Angular frontends and Flutter mobile apps, I deliver the whole stack in one consistent language.",
-      "p3Title": "Cloud & Quality",
-      "p3Desc": "Dockerized services, CI/CD on Azure DevOps and GitHub Actions, 70%+ unit test coverage and SonarQube checks, so performance and reliability are built in from the start."
+      "p3Title": "Quality & DevOps",
+      "p3Desc": "APIs containerised with Docker, CI/CD pipelines with GitHub Actions and deployment to Azure, automated tests with xUnit, Moq and FluentAssertions."
     },
     "highlights": {
       "heading": "Highlights",
-      "h1Metric": "50+",
+      "h1Metric": "57",
       "h1Label": "REST endpoints",
-      "h1Context": "Under 200 ms avg response, e-\u2060commerce platform",
-      "h2Metric": "70%+",
-      "h2Label": "Unit test coverage",
-      "h2Context": "xUnit + Moq, SonarQube",
-      "h3Metric": "~35%",
-      "h3Label": "Faster queries",
-      "h3Context": "T-\u2060SQL index tuning, finance app",
-      "h4Metric": "~40%",
-      "h4Label": "Faster perceived load",
-      "h4Context": "Angular lazy-loading, 8 modules",
-      "h5Metric": "200+",
-      "h5Label": "Active users",
-      "h5Context": "Personal finance SPA at peak"
+      "h1Context": "JWT, refresh tokens and roles, Audio Store",
+      "h2Metric": "85",
+      "h2Label": "Automated tests",
+      "h2Context": "xUnit, Moq, FluentAssertions",
+      "h3Metric": "<200",
+      "h3Label": "ms average API response",
+      "h3Context": "Audio Store e-\u2060commerce platform",
+      "h4Metric": "4",
+      "h4Label": "Independent services",
+      "h4Context": "Personal Finance Dashboard, personal project",
+      "h5Metric": "Redis",
+      "h5Label": "Distributed caching",
+      "h5Context": "Decorator pattern, Audio Store"
     },
     "ctaProjects": "See my projects",
     "ctaContact": "Let's talk"
   },
   "projects": {
-    "eyebrow": "02 — Projects",
+    "eyebrow": "03 — Projects",
     "title": "Things I've built",
     "subtitle": "A selection of web and mobile applications I've designed and developed end-\u2060to-\u2060end.",
     "ndaNote": "Selected work. Client projects under NDA are not shown.",
@@ -81,14 +82,14 @@
     "featured": {
       "badgeFeatured": "Featured",
       "badgeWeb": "Web",
-      "title": "Audio Store: Enterprise E-\u2060Commerce Platform",
-      "description": "A production-ready e-\u2060commerce platform built end-\u2060to-\u2060end during my internship at Exprivia: a customer storefront plus an admin panel for sales analytics, order tracking and promo codes. Built on 4-layer Clean Architecture with DDD, 50+ JWT-secured REST endpoints and an Angular SPA with NgRx and 8 lazy-loaded modules.",
-      "m1Value": "50+",
+      "title": "Audio Store: Full-\u2060Stack E-\u2060Commerce Platform",
+      "description": "A complete e-\u2060commerce platform I built from scratch during my internship at Exprivia: a customer storefront plus an admin panel for sales analytics, order management and promo codes. 4-layer Clean Architecture with DDD, 57 versioned REST endpoints with JWT and refresh tokens, Redis caching through the Decorator pattern and an Angular SPA with standalone components and lazy-\u2060loaded routes.",
+      "m1Value": "57",
       "m1Label": "REST endpoints",
-      "m2Value": "<200 ms",
-      "m2Label": "avg API response",
-      "m3Value": "70%+",
-      "m3Label": "test coverage",
+      "m2Value": "85",
+      "m2Label": "automated tests",
+      "m3Value": "<200 ms",
+      "m3Label": "avg API response",
       "viewCode": "View code",
       "viewCodeAria": "View Audio Store source code on GitHub (opens in a new tab)",
       "liveDemo": "Live demo",
@@ -117,9 +118,8 @@
     "showLess": "Show less",
     "items": {
       "1": {
-        "title": "Personal Finance App",
-        "description": "A full-\u2060stack personal finance manager with interactive dashboards, budgets and recurring-transaction support.",
-        "result": "200+ active users at peak"
+        "title": "Personal Finance Dashboard",
+        "description": "Personal project: transactions, budgets, savings goals and recurring bills. Backend split into 4 independent ASP.NET Core services, each with its own database; Angular frontend with Chart.js dashboards."
       },
       "2": {
         "title": "Rock Paper Scissors",
@@ -172,30 +172,30 @@
     }
   },
   "skills": {
-    "eyebrow": "03 — Skills",
+    "eyebrow": "04 — Skills",
     "title": "My tech toolbox",
     "subtitle": "Technologies I work with across the stack, from databases and APIs to web and mobile interfaces.",
     "groups": {
       "backend": "Backend",
       "architecture": "Architecture & Patterns",
-      "cloud": "Cloud & DevOps (Azure)",
+      "cloud": "Cloud & DevOps",
       "frontend": "Frontend & Web",
       "data": "Data & Messaging",
       "testing": "Testing & Quality"
     },
     "skillNames": {
-      "storedProcedures": "Stored Procedures",
       "queryOptimization": "Query Optimization",
-      "integrationTesting": "Integration Testing"
+      "integrationTesting": "Integration Testing",
+      "indexes": "Indexes & transactions"
     },
     "also": "Also: Flutter · Dart · Firebase · Agile/Scrum · Code Review · Visual Studio · Rider"
   },
   "contact": {
-    "eyebrow": "04 — CONTACT",
+    "eyebrow": "05 — CONTACT",
     "titlePrefix": "Let's build something that",
     "titleHighlight": "lasts",
-    "subtitle": "Open to full-time roles, freelance projects and collaborations. Tell me what you're building and I'll get back to you as soon as possible.",
-    "availability": "Available for new opportunities",
+    "subtitle": "Available immediately for full-time roles: remote, hybrid or on-site anywhere in Italy, and open to relocating. Tell me about the role and I'll get back to you as soon as possible.",
+    "availability": "Available immediately",
     "githubLabel": "GitHub",
     "linkedinLabel": "LinkedIn",
     "emailLabel": "Email",
@@ -233,7 +233,7 @@
     }
   },
   "footer": {
-    "tagline": "Senior Full-\u2060Stack .NET Developer building scalable, cloud-ready software.",
+    "tagline": "Full-\u2060Stack .NET Developer: C#, ASP.NET Core, Angular and SQL Server.",
     "navigate": "Navigate",
     "connect": "Connect",
     "github": "GitHub",
@@ -242,5 +242,54 @@
     "downloadCv": "Download CV",
     "copyright": "© 2026 Mohamed Mousa. Designed & built by me.",
     "backToTop": "Back to top"
+  },
+  "experience": {
+    "eyebrow": "02 — Journey",
+    "title": "My journey",
+    "subtitle": "Work, education and projects, in chronological order.",
+    "types": {
+      "work": "Work",
+      "edu": "Education",
+      "project": "Project"
+    },
+    "items": {
+      "exprivia": {
+        "title": "Full-\u2060Stack .NET Developer (curricular internship)",
+        "org": "Exprivia S.p.A. · Molfetta (BA), Italy",
+        "period": "Dec 2025 – May 2026",
+        "desc": "Built the Audio Store e-\u2060commerce platform from scratch (storefront and admin panel): 4-layer Clean Architecture, 57 JWT-secured REST endpoints, Redis caching, 85 automated tests and a GitHub Actions CI/CD pipeline."
+      },
+      "its": {
+        "title": "Higher Technical Diploma in Software Development (EQF 5)",
+        "org": "ITS Academy Apulia Digital",
+        "period": "2025 – 2026",
+        "desc": "Developer ED.I, final grade 110/110."
+      },
+      "finance": {
+        "title": "Personal Finance Dashboard",
+        "org": "Personal project",
+        "period": "2025",
+        "desc": "Full-stack app for transactions, budgets, savings goals and bills: a backend split into 4 independent ASP.NET Core services, each with its own database, and an Angular frontend with Chart.js dashboards."
+      },
+      "freelance": {
+        "title": "Freelance .NET Backend Developer",
+        "org": "Enterprise clients · remote",
+        "period": "Jan 2021 – Apr 2024",
+        "desc": "Backend components in microservice architectures, with asynchronous messaging (RabbitMQ, Azure Service Bus), API versioning and structured logging with Serilog. Code reviews and technical documentation in distributed teams."
+      },
+      "concentrix": {
+        "title": "Quality Evaluator, then Team Leader",
+        "org": "Concentrix · Cairo, Egypt",
+        "period": "Sep 2022 – Feb 2025",
+        "desc": "Evaluated customer service quality; then promoted to Team Leader, coordinating the team."
+      },
+      "mobile": {
+        "title": "Freelance Mobile Developer",
+        "org": "Freelance · remote",
+        "period": "2018 – 2020",
+        "desc": "10+ iOS and Android apps with Flutter, Dart and Firebase, including Wafra (e-\u2060commerce), a Point of Sale system and an attendance management app."
+      }
+    },
+    "cta": "Download the full CV"
   }
 }

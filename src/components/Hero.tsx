@@ -1,6 +1,6 @@
 import { ArrowDown, Download, FolderGit2, Mail } from 'lucide-react';
-import personalDarkImg from '../../assets/personal-dark.png';
-import personalLightImg from '../../assets/personal-light.png';
+import personalDarkImg from '../../assets/personal-dark.webp';
+import personalLightImg from '../../assets/personal-light.webp';
 import { getCvForLang } from '@/config/cv';
 import { useTranslation } from '@/i18n';
 import { useTheme } from '@/context/ThemeContext';

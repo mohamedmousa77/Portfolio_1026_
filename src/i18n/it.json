@@ -10,70 +10,71 @@
     "toggleMenu": "Apri o chiudi il menu di navigazione",
     "switchLangAria": "Cambia lingua in Inglese",
     "switchToLightAria": "Passa al tema chiaro",
-    "switchToDarkAria": "Passa al tema scuro"
+    "switchToDarkAria": "Passa al tema scuro",
+    "experience": "Percorso"
   },
   "hero": {
-    "badge": "Disponibile per nuove opportunità · Italia & Remoto",
+    "badge": "Disponibile da subito · Italia & Remoto",
     "firstName": "Mohamed",
     "lastName": "Mousa",
-    "subtitle": "Senior Full-\u2060Stack .NET Developer",
-    "descStart": "Progetto e sviluppo software enterprise scalabile con ",
+    "subtitle": "Full-\u2060Stack .NET Developer",
+    "descStart": "Sviluppo applicazioni web con ",
     "descAnd": " e ",
-    "descEnd": ", dal database al deployment, per web e mobile.",
+    "descEnd": ", dalle API e dal database fino al deployment.",
     "exploreProjects": "Esplora i progetti",
     "getInTouch": "Contattami",
     "downloadCv": "Scarica CV",
     "meta": "Puglia, Italia · Italiano · Inglese · Arabo",
-    "portraitAlt": "Ritratto di Mohamed Mousa, Senior Full-\u2060Stack .NET Developer",
+    "portraitAlt": "Ritratto di Mohamed Mousa, Full-\u2060Stack .NET Developer",
     "scrollAria": "Scorri verso la sezione Chi sono",
     "scroll": "Scorri"
   },
   "about": {
     "eyebrow": "01 — Chi sono",
     "title": "Software costruito per durare",
-    "intro1": "Sono uno sviluppatore Senior Full-Stack .NET. Realizzo applicazioni enterprise pensate per crescere, non solo per il lancio.",
-    "intro2": "Seguo l'intero ciclo di sviluppo, dallo schema SQL Server alla UI in Angular fino al deployment su Azure. Con Clean Architecture, DDD e CQRS mantengo il codice leggibile e testabile, anche quando team e requisiti crescono. Lavoro in italiano, inglese e arabo, con clienti in Italia, Emirati Arabi Uniti e Stati Uniti.",
+    "intro1": "Sono uno sviluppatore Full-\u2060Stack .NET: C#, ASP.NET Core, Angular e SQL Server. Costruisco applicazioni pensate per crescere, non solo per il lancio.",
+    "intro2": "Dal 2021 sviluppo componenti backend in architetture a microservizi come freelance. Durante il tirocinio in Exprivia ho realizzato da zero la piattaforma e-\u2060commerce Audio Store con Clean Architecture. Ho un Diploma ITS in Sviluppo Software (110/110) e lavoro in italiano, inglese e arabo.",
     "stats": {
-      "yearsValue": "5+",
-      "yearsLabel": "Anni di esperienza",
-      "projectsValue": "13+",
-      "projectsLabel": "Progetti completati",
+      "yearsValue": "Dal 2021",
+      "yearsLabel": "Sviluppo backend .NET",
+      "projectsValue": "110/110",
+      "projectsLabel": "Diploma ITS Sviluppo Software",
       "mobileValue": "10+",
-      "mobileLabel": "App Mobile",
+      "mobileLabel": "App mobile pubblicate",
       "cleanValue": "Clean",
       "cleanLabel": "Prima l'architettura"
     },
     "pillars": {
-      "p1Title": "Architettura Enterprise",
-      "p1Desc": "Clean Architecture, DDD e CQRS conferiscono a ogni sistema confini chiari e layer testabili, mantenendolo manutenibile nel tempo.",
+      "p1Title": "Architettura pulita",
+      "p1Desc": "Clean Architecture, DDD e CQRS danno a ogni sistema confini chiari e layer testabili, così resta manutenibile anche quando cresce.",
       "p2Title": "Full-\u2060Stack end-\u2060to-\u2060end",
-      "p2Desc": "Dagli schemi SQL Server e le API .NET ai frontend Angular e alle app mobile in Flutter, realizzo l'intero stack con un linguaggio coerente.",
-      "p3Title": "Cloud & Qualità",
-      "p3Desc": "Servizi containerizzati con Docker, CI/CD su Azure DevOps e GitHub Actions, oltre il 70% di copertura unit test e controlli SonarQube, per garantire prestazioni e affidabilità fin dall'inizio."
+      "p2Desc": "Dagli schemi SQL Server e le API .NET ai frontend Angular e alle app mobile in Flutter: realizzo l'intero stack con un approccio coerente.",
+      "p3Title": "Qualità & DevOps",
+      "p3Desc": "API containerizzate con Docker, pipeline CI/CD con GitHub Actions e deploy su Azure, test automatici con xUnit, Moq e FluentAssertions."
     },
     "highlights": {
       "heading": "Risultati chiave",
-      "h1Metric": "50+",
+      "h1Metric": "57",
       "h1Label": "Endpoint REST",
-      "h1Context": "Risposta media <200 ms, piattaforma e-\u2060commerce",
-      "h2Metric": "70%+",
-      "h2Label": "Copertura unit test",
-      "h2Context": "xUnit + Moq, SonarQube",
-      "h3Metric": "~35%",
-      "h3Label": "Query più veloci",
-      "h3Context": "Ottimizzazione indici T-\u2060SQL, app finanziaria",
-      "h4Metric": "~40%",
-      "h4Label": "Caricamento percepito più rapido",
-      "h4Context": "Lazy-loading Angular, 8 moduli",
-      "h5Metric": "200+",
-      "h5Label": "Utenti attivi",
-      "h5Context": "SPA di finanza personale al picco"
+      "h1Context": "JWT, refresh token e ruoli, Audio Store",
+      "h2Metric": "85",
+      "h2Label": "Test automatici",
+      "h2Context": "xUnit, Moq, FluentAssertions",
+      "h3Metric": "<200",
+      "h3Label": "ms di risposta API media",
+      "h3Context": "Piattaforma e-\u2060commerce Audio Store",
+      "h4Metric": "4",
+      "h4Label": "Servizi indipendenti",
+      "h4Context": "Personal Finance Dashboard, progetto personale",
+      "h5Metric": "Redis",
+      "h5Label": "Caching distribuito",
+      "h5Context": "Pattern Decorator, Audio Store"
     },
     "ctaProjects": "Vedi i miei progetti",
     "ctaContact": "Parliamone"
   },
   "projects": {
-    "eyebrow": "02 — Progetti",
+    "eyebrow": "03 — Progetti",
     "title": "Cose che ho costruito",
     "subtitle": "Una selezione di applicazioni web e mobile che ho progettato e sviluppato end-\u2060to-\u2060end.",
     "ndaNote": "Lavori selezionati. I progetti per clienti coperti da NDA non sono mostrati.",
@@ -81,14 +82,14 @@
     "featured": {
       "badgeFeatured": "In evidenza",
       "badgeWeb": "Web",
-      "title": "Audio Store: Piattaforma E-\u2060Commerce Enterprise",
-      "description": "Una piattaforma e-\u2060commerce pronta per la produzione sviluppata end-\u2060to-\u2060end durante il mio tirocinio presso Exprivia: uno storefront per i clienti e un pannello di amministrazione per statistiche di vendita, tracciamento ordini e codici promozionali. Basata su Clean Architecture a 4 livelli con DDD, oltre 50 endpoint REST protetti da JWT e una SPA Angular con NgRx e 8 moduli lazy-loaded.",
-      "m1Value": "50+",
+      "title": "Audio Store: piattaforma e-\u2060commerce full-\u2060stack",
+      "description": "Una piattaforma e-\u2060commerce completa che ho sviluppato da zero durante il tirocinio in Exprivia: storefront per i clienti e pannello admin con statistiche di vendita, gestione degli ordini e codici promozionali. Clean Architecture a 4 livelli con DDD, 57 endpoint REST versionati con JWT e refresh token, caching Redis con il pattern Decorator e una SPA Angular con standalone components e route lazy-\u2060loaded.",
+      "m1Value": "57",
       "m1Label": "endpoint REST",
-      "m2Value": "<200 ms",
-      "m2Label": "risposta API media",
-      "m3Value": "70%+",
-      "m3Label": "copertura test",
+      "m2Value": "85",
+      "m2Label": "test automatici",
+      "m3Value": "<200 ms",
+      "m3Label": "risposta API media",
       "viewCode": "Vedi codice",
       "viewCodeAria": "Visualizza il codice sorgente di Audio Store su GitHub (si apre in una nuova scheda)",
       "liveDemo": "Demo live",
@@ -117,9 +118,8 @@
     "showLess": "Mostra meno",
     "items": {
       "1": {
-        "title": "App di Finanza Personale",
-        "description": "Gestionale di finanza personale full-\u2060stack con dashboard interattive, budget e transazioni ricorrenti.",
-        "result": "200+ utenti attivi al picco"
+        "title": "Personal Finance Dashboard",
+        "description": "Progetto personale: transazioni, budget, obiettivi di risparmio e bollette ricorrenti. Backend in 4 servizi ASP.NET Core indipendenti, ognuno con il proprio database; frontend Angular con dashboard Chart.js."
       },
       "2": {
         "title": "Sasso, carta, forbice",
@@ -172,30 +172,30 @@
     }
   },
   "skills": {
-    "eyebrow": "03 — Competenze",
+    "eyebrow": "04 — Competenze",
     "title": "Il mio stack tecnologico",
     "subtitle": "Le tecnologie con cui lavoro sull'intero stack, dai database e le API alle interfacce web e mobile.",
     "groups": {
       "backend": "Backend",
       "architecture": "Architettura & Pattern",
-      "cloud": "Cloud & DevOps (Azure)",
+      "cloud": "Cloud & DevOps",
       "frontend": "Frontend & Web",
       "data": "Dati & Messaging",
       "testing": "Testing & Qualità"
     },
     "skillNames": {
-      "storedProcedures": "Stored Procedure",
       "queryOptimization": "Ottimizzazione query",
-      "integrationTesting": "Integration Testing"
+      "integrationTesting": "Integration Testing",
+      "indexes": "Indici & transazioni"
     },
     "also": "Inoltre: Flutter · Dart · Firebase · Agile/Scrum · Code Review · Visual Studio · Rider"
   },
   "contact": {
-    "eyebrow": "04 — CONTATTI",
+    "eyebrow": "05 — CONTATTI",
     "titlePrefix": "Costruiamo qualcosa che",
     "titleHighlight": "duri",
-    "subtitle": "Disponibile per ruoli full-time, progetti freelance e collaborazioni. Raccontami cosa stai costruendo e ti risponderò il prima possibile.",
-    "availability": "Disponibile per nuove opportunità",
+    "subtitle": "Disponibile da subito per ruoli full-time: da remoto, in ibrido o in sede in tutta Italia, anche con trasferimento. Scrivimi e ti risponderò il prima possibile.",
+    "availability": "Disponibile da subito",
     "githubLabel": "GitHub",
     "linkedinLabel": "LinkedIn",
     "emailLabel": "Email",
@@ -233,7 +233,7 @@
     }
   },
   "footer": {
-    "tagline": "Senior Full-\u2060Stack .NET Developer che realizza software scalabile e cloud-ready.",
+    "tagline": "Full-\u2060Stack .NET Developer: C#, ASP.NET Core, Angular e SQL Server.",
     "navigate": "Naviga",
     "connect": "Connettiti",
     "github": "GitHub",
@@ -242,5 +242,54 @@
     "downloadCv": "Scarica CV",
     "copyright": "© 2026 Mohamed Mousa. Progettato e sviluppato da me.",
     "backToTop": "Torna su"
+  },
+  "experience": {
+    "eyebrow": "02 — Percorso",
+    "title": "Il mio percorso",
+    "subtitle": "Esperienze, formazione e progetti, in ordine cronologico.",
+    "types": {
+      "work": "Lavoro",
+      "edu": "Formazione",
+      "project": "Progetto"
+    },
+    "items": {
+      "exprivia": {
+        "title": "Full-\u2060Stack .NET Developer (tirocinio curriculare)",
+        "org": "Exprivia S.p.A. · Molfetta (BA)",
+        "period": "dic 2025 – mag 2026",
+        "desc": "Ho realizzato da zero la piattaforma e-\u2060commerce Audio Store (storefront e pannello admin): Clean Architecture a 4 livelli, 57 endpoint REST con JWT, caching Redis, 85 test automatici e pipeline CI/CD con GitHub Actions."
+      },
+      "its": {
+        "title": "Diploma di Tecnico Superiore in Sviluppo Software (EQF 5)",
+        "org": "ITS Academy Apulia Digital",
+        "period": "2025 – 2026",
+        "desc": "Developer ED.I, votazione finale 110/110."
+      },
+      "finance": {
+        "title": "Personal Finance Dashboard",
+        "org": "Progetto personale",
+        "period": "2025",
+        "desc": "Applicazione full-stack per transazioni, budget, obiettivi di risparmio e bollette: backend in 4 servizi ASP.NET Core indipendenti, ognuno con il proprio database, e frontend Angular con dashboard Chart.js."
+      },
+      "freelance": {
+        "title": "Freelance .NET Backend Developer",
+        "org": "Clienti enterprise · da remoto",
+        "period": "gen 2021 – apr 2024",
+        "desc": "Componenti backend in architetture a microservizi, con messaggistica asincrona (RabbitMQ, Azure Service Bus), versioning delle API e logging strutturato con Serilog. Code review e documentazione tecnica in team distribuiti."
+      },
+      "concentrix": {
+        "title": "Quality Evaluator, poi Team Leader",
+        "org": "Concentrix · Il Cairo",
+        "period": "set 2022 – feb 2025",
+        "desc": "Valutazione della qualità del servizio clienti; poi promosso a Team Leader, con coordinamento del team."
+      },
+      "mobile": {
+        "title": "Freelance Mobile Developer",
+        "org": "Freelance · da remoto",
+        "period": "2018 – 2020",
+        "desc": "Oltre 10 app iOS e Android in Flutter, Dart e Firebase, tra cui Wafra (e-\u2060commerce), un sistema Point of Sale e un'app di gestione presenze."
+      }
+    },
+    "cta": "Scarica il CV completo"
   }
 }

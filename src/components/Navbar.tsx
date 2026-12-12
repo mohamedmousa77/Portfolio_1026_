@@ -6,6 +6,7 @@ import { useTheme } from '@/context/ThemeContext';
 const links = [
   { labelKey: 'nav.home', href: '#home', id: 'home' },
   { labelKey: 'nav.about', href: '#about', id: 'about' },
+  { labelKey: 'nav.experience', href: '#experience', id: 'experience' },
   { labelKey: 'nav.projects', href: '#projects', id: 'projects' },
   { labelKey: 'nav.skills', href: '#skills', id: 'skills' },
   { labelKey: 'nav.contact', href: '#contact', id: 'contact' },

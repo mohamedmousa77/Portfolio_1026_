@@ -3,7 +3,7 @@ import fallbackCv from '../../assets/Mohamed_Mousa_CV_IT.pdf';
 
 // Automatically resolves localized CV files from /assets/ when added,
 // falling back to Mohamed_Mousa_CV.pdf so the download link never breaks.
-// TODO: Place Mohamed_Mousa_CV_EN.pdf and Mohamed_Mousa_CV_IT.pdf in /assets/ (or public/assets/).
+// The PDFs in /assets/ are copies of the CVs built in InterviewKit/cv: replace both together.
 const cvAssets = import.meta.glob<string>('../../assets/*.pdf', {
   eager: true,
   import: 'default',

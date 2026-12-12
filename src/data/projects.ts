@@ -1,11 +1,11 @@
-import attendanceImg from '../../assets/Attendance.png';
-import lostAndFoundImg from '../../assets/L&F.png';
-import posImg from '../../assets/pos1.png';
-import connect4Img from '../../assets/connect-four-game.png';
-import personalFinImgance from '../../assets/Personal-finance.png';
-import rbs from '../../assets/rock-paper-scissors.png';
-import productPage from '../../assets/product-page.png';
-import multiApp from '../../assets/multi-aoo.png';
+import attendanceImg from '../../assets/Attendance.webp';
+import lostAndFoundImg from '../../assets/L&F.webp';
+import posImg from '../../assets/pos1.webp';
+import connect4Img from '../../assets/connect-four-game.webp';
+import personalFinImgance from '../../assets/Personal-finance.webp';
+import rbs from '../../assets/rock-paper-scissors.webp';
+import productPage from '../../assets/product-page.webp';
+import multiApp from '../../assets/multi-aoo.webp';
 
 export type ProjectCategory = 'Web' | 'Mobile';
 
@@ -45,45 +45,44 @@ export interface FeaturedProject {
   liveUrl?: string;
 }
 
-// Automatically resolves audio-store-storefront.png and audio-store-admin.png from /assets/
+// Resolves optional images (audio-store-*.webp, wafra.png) from /assets/
 // when added, without failing the Vite build if the files are not placed in /assets/ yet.
-// TODO: Place audio-store-storefront.png and audio-store-admin.png in the root /assets/ folder.
 const assetImages = import.meta.glob<string>('../../assets/*.{png,jpg,jpeg,webp}', {
   eager: true,
   import: 'default',
 });
 
 export const featuredProject: FeaturedProject = {
-  title: 'Audio Store: Enterprise E-\u2060Commerce Platform',
+  title: 'Audio Store: Full-\u2060Stack E-\u2060Commerce Platform',
   description:
-    'A production-ready e-\u2060commerce platform built end-\u2060to-\u2060end during my internship at Exprivia: a customer storefront plus an admin panel for sales analytics, order tracking and promo codes. Built on 4-layer Clean Architecture with DDD, 50+ JWT-secured REST endpoints and an Angular SPA with NgRx and 8 lazy-loaded modules.',
+    'A complete e-\u2060commerce platform I built from scratch during my internship at Exprivia: a customer storefront plus an admin panel for sales analytics, order management and promo codes. 4-layer Clean Architecture with DDD, 57 versioned REST endpoints with JWT and refresh tokens, Redis caching through the Decorator pattern and an Angular SPA with standalone components and lazy-\u2060loaded routes.',
   badges: [
     { label: 'Featured', variant: 'featured' },
     { label: 'Web', variant: 'category' },
   ],
   metrics: [
-    { value: '50+', label: 'REST endpoints' },
+    { value: '57', label: 'REST endpoints' },
+    { value: '85', label: 'automated tests' },
     { value: '<200 ms', label: 'avg API response' },
-    { value: '70%+', label: 'test coverage' },
   ],
   tags: [
     'ASP.NET Core',
     'Angular',
     'SQL Server',
     'EF Core',
-    'NgRx',
+    'Redis',
     'Docker',
     'GitHub Actions',
     'xUnit',
   ],
   images: [
     {
-      src: assetImages['../../assets/audio-store-storefront.png'],
+      src: assetImages['../../assets/audio-store-storefront.webp'],
       alt: 'Audio Store storefront home page with a featured headphone product',
       caption: 'Storefront',
     },
     {
-      src: assetImages['../../assets/audio-store-admin.png'],
+      src: assetImages['../../assets/audio-store-admin.webp'],
       alt: 'Audio Store admin dashboard with sales totals, orders by status and sales by category',
       caption: 'Admin panel',
     },
@@ -94,13 +93,12 @@ export const featuredProject: FeaturedProject = {
 export const projects: Project[] = [
   {
     id: 1,
-    title: 'Personal Finance App',
+    title: 'Personal Finance Dashboard',
     description:
-      'A full-\u2060stack personal finance manager with interactive dashboards, budgets and recurring-transaction support.',
-    resultKey: 'projects.items.1.result',
-    technologies: ['Angular', 'ASP.NET Core', 'SQL Server', 'EF Core', 'Chart.js'],
+      'Personal project: transactions, budgets, savings goals and recurring bills. Backend split into 4 independent ASP.NET Core services, each with its own database; Angular frontend with Chart.js dashboards.',
+    technologies: ['ASP.NET Core', 'Microservices', 'Angular', 'SQL Server', 'Chart.js'],
     category: 'Web',
-    github: 'https://github.com/mohamedmousa7777/FinancialApp',
+    github: 'https://github.com/mohamedmousa77/FinancialApp',
     image: personalFinImgance,
   },
   {
@@ -110,7 +108,7 @@ export const projects: Project[] = [
       'A classic hand game with score tracking, smooth animations and a clean responsive layout playable on any device.',
     technologies: ['HTML', 'JavaScript', 'TypeScript', 'CSS'],
     category: 'Web',
-    github: 'https://github.com/mohamedmousa7777/Rock--Paper--Scissors-game',
+    github: 'https://github.com/mohamedmousa77/Rock--Paper--Scissors-game',
     image: rbs,
   },
   {
@@ -120,7 +118,7 @@ export const projects: Project[] = [
       'A two-player strategy game with drop animations, win detection and a minimalist board UI built in Angular.',
     technologies: ['Angular', 'TypeScript', 'CSS'],
     category: 'Web',
-    github: 'https://github.com/mohamedmousa7777/Connect-Four-Game',
+    github: 'https://github.com/mohamedmousa77/Connect-Four-Game',
     image: connect4Img,
   },
   {
@@ -151,7 +149,7 @@ export const projects: Project[] = [
       'A responsive product detail page with image gallery, variant selection, cart preview and accessible markup.',
     technologies: ['HTML', 'JavaScript', 'TypeScript', 'CSS'],
     category: 'Web',
-    github: 'https://github.com/mohamedmousa77',
+    github: 'https://github.com/mohamedmousa77/E-commerce-page',
     image: productPage,
   },
   {
@@ -161,7 +159,7 @@ export const projects: Project[] = [
       'A mobile attendance system for tracking employee check-in/out, generating reports and managing leave requests via REST API.',
     technologies: ['Flutter', 'Dart', 'REST API'],
     category: 'Mobile',
-    github: 'https://github.com/mohamedmousa7777/Attendance-App',
+    github: 'https://github.com/mohamedmousa77/Attendance-App',
     image: attendanceImg,
   },
   {
@@ -198,7 +196,7 @@ export const projects: Project[] = [
       'A short-video feed app with vertical scroll, like/comment interactions and a profile screen built in Flutter.',
     technologies: ['Flutter', 'Dart', 'REST API'],
     category: 'Mobile',
-    github: 'https://github.com/mohamedmousa77',
+    github: 'https://github.com/mohamedmousa77/Tik-Tok-Clone',
   },
   {
     id: 12,
@@ -207,7 +205,7 @@ export const projects: Project[] = [
       'A community app to report and discover lost or found items with image uploads, search and category filters.',
     technologies: ['Flutter', 'Dart', 'REST API'],
     category: 'Mobile',
-    github: 'https://github.com/mohamedmousa77',
+    github: 'https://github.com/mohamedmousa77/Lost-And-Found-Application',
     image: lostAndFoundImg,
   },
   {
@@ -217,7 +215,7 @@ export const projects: Project[] = [
       'A mobile POS system for managing products, processing sales and printing receipts, synced with a REST API backend.',
     technologies: ['Flutter', 'Dart', 'REST API'],
     category: 'Mobile',
-    github: 'https://github.com/mohamedmousa77',
+    github: 'https://github.com/mohamedmousa77/Point-Of-Sale-Application',
     image: posImg,
   },
 ];

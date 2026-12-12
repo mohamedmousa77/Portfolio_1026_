@@ -1,4 +1,4 @@
-import { Layers, Clock, Smartphone, Award, FolderGit2, Mail } from 'lucide-react';
+import { GraduationCap, Clock, Smartphone, Award, FolderGit2, Mail } from 'lucide-react';
 import { useTranslation } from '@/i18n';
 
 interface StatItem {
@@ -21,7 +21,7 @@ interface HighlightItem {
 
 const stats: StatItem[] = [
   { icon: Clock, valueKey: 'about.stats.yearsValue', labelKey: 'about.stats.yearsLabel' },
-  { icon: Layers, valueKey: 'about.stats.projectsValue', labelKey: 'about.stats.projectsLabel' },
+  { icon: GraduationCap, valueKey: 'about.stats.projectsValue', labelKey: 'about.stats.projectsLabel' },
   { icon: Smartphone, valueKey: 'about.stats.mobileValue', labelKey: 'about.stats.mobileLabel' },
   { icon: Award, valueKey: 'about.stats.cleanValue', labelKey: 'about.stats.cleanLabel' },
 ];
@@ -40,7 +40,7 @@ const pillars: PillarItem[] = [
   {
     titleKey: 'about.pillars.p3Title',
     descriptionKey: 'about.pillars.p3Desc',
-    chips: ['Azure DevOps', 'Docker', 'xUnit & Moq', 'SonarQube'],
+    chips: ['Docker', 'GitHub Actions', 'Azure', 'xUnit & Moq'],
   },
 ];
 

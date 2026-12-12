@@ -5,6 +5,7 @@ import { useTranslation } from '@/i18n';
 const navLinks = [
   { labelKey: 'nav.home', href: '#home' },
   { labelKey: 'nav.about', href: '#about' },
+  { labelKey: 'nav.experience', href: '#experience' },
   { labelKey: 'nav.projects', href: '#projects' },
   { labelKey: 'nav.skills', href: '#skills' },
   { labelKey: 'nav.contact', href: '#contact' },

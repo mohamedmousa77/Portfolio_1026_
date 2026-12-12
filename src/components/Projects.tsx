@@ -78,7 +78,6 @@ function BrowserFrame({
             className="h-full w-full object-cover object-left-top"
           />
         ) : (
-          // TODO: Add audio-store-storefront.png and audio-store-admin.png to the /assets/ folder
           <div
             role="img"
             aria-label={altText}
