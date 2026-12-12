@@ -254,7 +254,7 @@
     },
     "items": {
       "exprivia": {
-        "title": "Full-\u2060Stack .NET Developer (tirocinio curriculare)",
+        "title": "Full-\u2060Stack .NET Developer",
         "org": "Exprivia S.p.A. · Molfetta (BA)",
         "period": "dic 2025 – mag 2026",
         "desc": "Ho realizzato da zero la piattaforma e-\u2060commerce Audio Store (storefront e pannello admin): Clean Architecture a 4 livelli, 57 endpoint REST con JWT, caching Redis, 85 test automatici e pipeline CI/CD con GitHub Actions."

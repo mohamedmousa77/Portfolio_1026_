@@ -254,7 +254,7 @@
     },
     "items": {
       "exprivia": {
-        "title": "Full-\u2060Stack .NET Developer (curricular internship)",
+        "title": "Full-\u2060Stack .NET Developer",
         "org": "Exprivia S.p.A. · Molfetta (BA), Italy",
         "period": "Dec 2025 – May 2026",
         "desc": "Built the Audio Store e-\u2060commerce platform from scratch (storefront and admin panel): 4-layer Clean Architecture, 57 JWT-secured REST endpoints, Redis caching, 85 automated tests and a GitHub Actions CI/CD pipeline."

@@ -1,0 +1,37 @@
+# Mohamed Mousa
+
+> Full-Stack .NET Developer based in Puglia, Italy. C#, ASP.NET Core, REST APIs, Angular and SQL Server, with Clean Architecture. Available immediately for full-time roles: remote, hybrid or on-site anywhere in Italy, open to relocating. Languages: Italian, English, Arabic (native).
+
+Website: https://www.mohamedmousa.it/
+LinkedIn: https://www.linkedin.com/in/mohamedmousa-/
+GitHub: https://github.com/mohamedmousa77
+Email: mohamed.mousa.contact@gmail.com
+
+## Experience
+
+- Full-Stack .NET Developer, Exprivia S.p.A., Molfetta (BA), Italy, Dec 2025 – May 2026. Built the Audio Store e-commerce platform from scratch (customer storefront and admin panel): 4-layer Clean Architecture (Domain, Application, Infrastructure, API) with Domain-Driven Design, 57 versioned REST endpoints with JWT, rotating refresh tokens and ASP.NET Identity roles, EF Core Code-First on SQL Server with Repository and Unit of Work, Redis caching through the Decorator pattern, FluentValidation and MediatR, 85 automated tests (xUnit, Moq, FluentAssertions), Docker and a GitHub Actions CI/CD pipeline deploying to Azure. Angular SPA with standalone components, lazy-loaded routes, guards and HTTP interceptors.
+- Freelance .NET Backend Developer, remote, Jan 2021 – Apr 2024. Backend components in microservice architectures for enterprise clients: asynchronous messaging with RabbitMQ and Azure Service Bus, API versioning, structured logging with Serilog, code reviews and technical documentation.
+- Freelance Mobile Developer, remote, 2018 – 2020. 10+ iOS and Android apps with Flutter, Dart and Firebase.
+- Quality Evaluator, then Team Leader, Concentrix, Cairo, Egypt, Sep 2022 – Feb 2025.
+
+## Education
+
+- Higher Technical Diploma in Software Development (EQF Level 5), Developer ED.I, ITS Academy Apulia Digital, 2025 – 2026, final grade 110/110.
+
+## Projects
+
+- [Audio Store](https://github.com/mohamedmousa77/Audio-Store): full-stack e-commerce platform, ASP.NET Core, Angular, SQL Server, EF Core, Redis, Docker, xUnit.
+- [Personal Finance Dashboard](https://github.com/mohamedmousa77/FinancialApp): personal project; backend split into 4 independent ASP.NET Core services, each with its own database; Angular frontend with Chart.js dashboards.
+
+## Skills
+
+- Backend: C#, .NET, ASP.NET Core Web API, REST, JWT, ASP.NET Identity, MediatR, FluentValidation, AutoMapper, Swagger/OpenAPI
+- Frontend: Angular (standalone components, signals), TypeScript, RxJS, HTML5, SCSS, Tailwind CSS
+- Data: SQL Server, T-SQL, Entity Framework Core, LINQ, indexing, transactions, Redis, RabbitMQ
+- Architecture: Clean Architecture, Domain-Driven Design, CQRS, SOLID, Repository, Unit of Work, Decorator, microservices
+- DevOps and testing: Docker, GitHub Actions, Azure App Service, Azure DevOps, Git, xUnit, Moq, FluentAssertions
+
+## Optional
+
+- [CV in Italian (PDF)](https://www.mohamedmousa.it/Mohamed_Mousa_CV_IT.pdf)
+- [CV in English (PDF)](https://www.mohamedmousa.it/Mohamed_Mousa_CV_EN.pdf)

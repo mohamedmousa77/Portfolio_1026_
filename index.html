@@ -1,8 +1,17 @@
 <!doctype html>
-<html lang="en">
+<html lang="it">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+
+    <!-- Send visitors who reach the bare domain to the canonical www address -->
+    <style>.js #root > main { display: none; }</style>
+    <script>
+      document.documentElement.classList.add("js");
+      if (location.hostname === 'mohamedmousa.it') {
+        location.replace('https://www.mohamedmousa.it' + location.pathname + location.search + location.hash);
+      }
+    </script>
 
     <!-- Favicon & App Icons -->
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -13,30 +22,120 @@
 
     <!-- Primary Meta & Canonical -->
     <title>Mohamed Mousa | Full-Stack .NET Developer</title>
-    <meta name="description" content="Portfolio of Mohamed Mousa, Full-Stack .NET Developer. C#, ASP.NET Core, Angular and SQL Server, with Clean Architecture. Based in Puglia, Italy: available immediately, remote, hybrid or on-site." />
-    <link rel="canonical" href="https://mohamedmousa.it/" />
+    <meta name="description" content="Mohamed Mousa, Full-Stack .NET Developer in Puglia, Italy: C#, ASP.NET Core, Angular and SQL Server, with Clean Architecture. Available immediately: remote, hybrid or on-site anywhere in Italy." />
+    <meta name="author" content="Mohamed Mousa" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://www.mohamedmousa.it/" />
+    <link rel="alternate" type="text/plain" title="LLM summary" href="https://www.mohamedmousa.it/llms.txt" />
 
     <!-- Open Graph (WhatsApp, LinkedIn, Telegram, iMessage) -->
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://mohamedmousa.it/" />
+    <meta property="og:type" content="profile" />
+    <meta property="og:url" content="https://www.mohamedmousa.it/" />
     <meta property="og:site_name" content="Mohamed Mousa" />
     <meta property="og:title" content="Mohamed Mousa | Full-Stack .NET Developer" />
-    <meta property="og:description" content="Full-Stack .NET Developer: .NET, Angular and SQL Server projects, web and mobile." />
-    <meta property="og:image" content="https://mohamedmousa.it/og-image.png" />
+    <meta property="og:description" content="Full-Stack .NET Developer: C#, ASP.NET Core, Angular and SQL Server. Based in Puglia, Italy, available immediately." />
+    <meta property="og:image" content="https://www.mohamedmousa.it/og-image.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Mohamed Mousa, Full-Stack .NET Developer" />
-    <meta property="og:locale" content="en_US" />
-    <meta property="og:locale:alternate" content="it_IT" />
+    <meta property="og:locale" content="it_IT" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="profile:first_name" content="Mohamed" />
+    <meta property="profile:last_name" content="Mousa" />
 
     <!-- Twitter / X Card -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Mohamed Mousa | Full-Stack .NET Developer" />
-    <meta name="twitter:description" content="Full-Stack .NET Developer: .NET, Angular and SQL Server projects." />
-    <meta name="twitter:image" content="https://mohamedmousa.it/og-image.png" />
+    <meta name="twitter:description" content="Full-Stack .NET Developer: C#, ASP.NET Core, Angular and SQL Server. Based in Puglia, Italy." />
+    <meta name="twitter:image" content="https://www.mohamedmousa.it/og-image.png" />
+
+    <!-- Structured data: tells Google and AI assistants who this page is about -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://www.mohamedmousa.it/#person",
+            "name": "Mohamed Mousa",
+            "givenName": "Mohamed",
+            "familyName": "Mousa",
+            "jobTitle": "Full-Stack .NET Developer",
+            "description": "Full-Stack .NET Developer focused on C#, ASP.NET Core, REST APIs, Angular and SQL Server, with Clean Architecture. Built the Audio Store e-commerce platform at Exprivia (57 REST endpoints, Redis caching, 85 automated tests, CI/CD with GitHub Actions).",
+            "url": "https://www.mohamedmousa.it/",
+            "image": "https://www.mohamedmousa.it/og-image.png",
+            "email": "mailto:mohamed.mousa.contact@gmail.com",
+            "address": { "@type": "PostalAddress", "addressRegion": "Puglia", "addressCountry": "IT" },
+            "knowsLanguage": ["it", "en", "ar"],
+            "knowsAbout": [
+              "C#", ".NET", "ASP.NET Core", "REST API", "Angular", "TypeScript", "SQL Server",
+              "Entity Framework Core", "Clean Architecture", "Domain-Driven Design", "CQRS",
+              "Microservices", "Redis", "Docker", "GitHub Actions", "Azure", "xUnit", "Flutter"
+            ],
+            "hasOccupation": {
+              "@type": "Occupation",
+              "name": "Full-Stack .NET Developer",
+              "occupationLocation": { "@type": "Country", "name": "Italy" },
+              "skills": "C#, ASP.NET Core, Angular, SQL Server, Entity Framework Core, Clean Architecture, Docker"
+            },
+            "alumniOf": [
+              { "@type": "EducationalOrganization", "name": "ITS Academy Apulia Digital" }
+            ],
+            "sameAs": [
+              "https://www.linkedin.com/in/mohamedmousa-/",
+              "https://github.com/mohamedmousa77"
+            ]
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://www.mohamedmousa.it/#profilepage",
+            "url": "https://www.mohamedmousa.it/",
+            "name": "Mohamed Mousa | Full-Stack .NET Developer",
+            "inLanguage": ["it", "en"],
+            "dateModified": "2026-12-12",
+            "mainEntity": { "@id": "https://www.mohamedmousa.it/#person" }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.mohamedmousa.it/#website",
+            "url": "https://www.mohamedmousa.it/",
+            "name": "Mohamed Mousa",
+            "publisher": { "@id": "https://www.mohamedmousa.it/#person" }
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <!--
+        Static summary for crawlers and AI tools that do not run JavaScript.
+        React replaces it as soon as the app loads; keep it in step with the site.
+      -->
+      <main style="max-width:760px;margin:0 auto;padding:48px 20px;font-family:system-ui,sans-serif;color:#cbd5e1;background:#0a0e1a">
+        <h1>Mohamed Mousa — Full-Stack .NET Developer</h1>
+        <p>Sviluppatore Full-Stack .NET in Puglia (Italia): C#, ASP.NET Core, API REST, Angular e SQL Server, con Clean Architecture. Disponibile da subito: da remoto, in ibrido o in sede in tutta Italia, anche con trasferimento.</p>
+        <p>Full-Stack .NET Developer based in Puglia, Italy: C#, ASP.NET Core, REST APIs, Angular and SQL Server, with Clean Architecture. Available immediately: remote, hybrid or on-site anywhere in Italy.</p>
+        <h2>Esperienza / Experience</h2>
+        <ul>
+          <li><strong>Full-Stack .NET Developer — Exprivia S.p.A.</strong>, Molfetta (BA), dic 2025 – mag 2026: piattaforma e-commerce Audio Store da zero, Clean Architecture a 4 livelli, 57 endpoint REST con JWT, caching Redis, 85 test automatici, CI/CD con GitHub Actions.</li>
+          <li><strong>Freelance .NET Backend Developer</strong>, gen 2021 – apr 2024: componenti backend in architetture a microservizi, RabbitMQ, Azure Service Bus, Serilog.</li>
+          <li><strong>Freelance Mobile Developer</strong>, 2018 – 2020: oltre 10 app Flutter, Dart e Firebase.</li>
+        </ul>
+        <h2>Formazione / Education</h2>
+        <p>Diploma di Tecnico Superiore in Sviluppo Software (EQF 5), ITS Academy Apulia Digital, 110/110.</p>
+        <h2>Progetti / Projects</h2>
+        <ul>
+          <li><a href="https://github.com/mohamedmousa77/Audio-Store">Audio Store</a>: ASP.NET Core, Angular, SQL Server, EF Core, Redis, Docker, xUnit.</li>
+          <li><a href="https://github.com/mohamedmousa77/FinancialApp">Personal Finance Dashboard</a>: 4 servizi ASP.NET Core indipendenti, Angular, Chart.js.</li>
+        </ul>
+        <p>
+          <a href="https://www.linkedin.com/in/mohamedmousa-/">LinkedIn</a> ·
+          <a href="https://github.com/mohamedmousa77">GitHub</a> ·
+          <a href="mailto:mohamed.mousa.contact@gmail.com">mohamed.mousa.contact@gmail.com</a>
+        </p>
+      </main>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

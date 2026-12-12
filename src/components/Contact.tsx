@@ -14,7 +14,7 @@ import {
   Clock,
   RotateCcw,
 } from 'lucide-react';
-import { supabase } from '@/lib/supabase';
+import { sendContactMessage } from '@/lib/contact';
 import { getCvForLang } from '@/config/cv';
 import { useTranslation } from '@/i18n';
 
@@ -151,17 +151,12 @@ export default function Contact() {
     if (!validate()) return;
     setStatus('loading');
     try {
-      const trimmedMessage = form.message.trim();
-      const finalMessage = selectedTopic
-        ? `[Topic: ${selectedTopic}] ${trimmedMessage}`
-        : trimmedMessage;
-
-      const { error } = await supabase.from('contact_messages').insert({
+      await sendContactMessage({
         name: form.name.trim(),
         email: form.email.trim(),
-        message: finalMessage,
+        message: form.message.trim(),
+        topic: selectedTopic,
       });
-      if (error) throw error;
       setStatus('success');
       setForm({ name: '', email: '', message: '' });
       setSelectedTopic(null);
