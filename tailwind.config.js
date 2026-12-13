@@ -29,6 +29,7 @@ export default {
       animation: {
         'fade-up': 'fadeUp 0.7s ease-out forwards',
         'fade-in': 'fadeIn 0.6s ease-out forwards',
+        'rise-in': 'riseIn 0.7s ease-out both',
         'float': 'float 6s ease-in-out infinite',
         'glow-pulse': 'glowPulse 3s ease-in-out infinite',
         'gradient-shift': 'gradientShift 8s ease infinite',
@@ -39,6 +40,10 @@ export default {
         fadeUp: {
           '0%': { opacity: '0', transform: 'translateY(30px)' },
           '100%': { opacity: '1', transform: 'translateY(0)' },
+        },
+        riseIn: {
+          '0%': { transform: 'translateY(30px)' },
+          '100%': { transform: 'translateY(0)' },
         },
         fadeIn: {
           '0%': { opacity: '0' },

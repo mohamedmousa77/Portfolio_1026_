@@ -42,24 +42,24 @@ export default function Hero() {
               <span className="break-words">{t('hero.badge')}</span>
             </div>
 
-            <h1
-              className="font-bold tracking-[-0.02em] leading-[1.08] mb-5 animate-fade-up"
-              style={{
-                fontSize: 'clamp(2.5rem, 6vw, 4.5rem)',
-                animationDelay: '0.1s',
-                opacity: 0,
-              }}
-            >
-              <span className="block text-[#F8FAFC]">{t('hero.firstName')}</span>
-              <span className="gradient-text animate-gradient-shift">{t('hero.lastName')}</span>
+            {/* The H1 must never start hidden (no opacity: 0): crawlers that render
+                the page snapshot it before animations run and report a missing H1. */}
+            <h1 className="mb-5">
+              <span
+                className="block font-bold tracking-[-0.02em] leading-[1.08] animate-rise-in"
+                style={{ fontSize: 'clamp(2.5rem, 6vw, 4.5rem)', animationDelay: '0.1s' }}
+              >
+                <span className="block text-[#F8FAFC]">{t('hero.firstName')}</span>
+                <span className="gradient-text animate-gradient-shift">{t('hero.lastName')}</span>
+              </span>
+              <span className="sr-only"> | </span>
+              <span
+                className="block mt-5 text-[20px] sm:text-[22px] md:text-[26px] lg:text-[28px] leading-snug text-[#F8FAFC] font-semibold animate-rise-in"
+                style={{ animationDelay: '0.25s' }}
+              >
+                {t('hero.subtitle')}
+              </span>
             </h1>
-
-            <p
-              className="text-[20px] sm:text-[22px] md:text-[26px] lg:text-[28px] leading-snug text-[#F8FAFC] font-semibold mb-5 animate-fade-up"
-              style={{ animationDelay: '0.25s', opacity: 0 }}
-            >
-              {t('hero.subtitle')}
-            </p>
 
             <p
               className="max-w-[60ch] mx-auto lg:mx-0 text-base md:text-lg text-slate-300 leading-relaxed mb-9 animate-fade-up"
